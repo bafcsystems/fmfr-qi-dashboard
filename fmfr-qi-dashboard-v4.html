@@ -189,7 +189,6 @@ tr:hover td{background:var(--surface2)}
       <option>Ryan Overberger</option>
       <option>Scott Kristiniak</option>
       <option>Bryn Armentrout</option>
-      <option>Rob Harris</option>
       <option>Brandon Felldin</option>
     </select>
 
@@ -618,7 +617,6 @@ const USERS = {
   'Ryan Overberger': { pin:'8c9a013ab70c0434313e3e881c310b9ff24aff1075255ceede3f2c239c231623', role:'coordinator', initials:'RO', color:'#3fb950', reviewer_key:null },
   'Scott Kristiniak': { pin:'85d6385b945c0d602103db39b0b654b2af93b5127938e26a959c123f0789b948', role:'reviewer', initials:'SK', color:'#bc8cff', reviewer_key:'Kristiniak' },
   'Bryn Armentrout': { pin:'6c94e35ccc352d4e9ef0b99562cff995a5741ce8de8ad11b568892934daee366', role:'reviewer', initials:'BA', color:'#f85149', reviewer_key:'Armentrout' },
-  'Rob Harris': { pin:'77459b9b941bcb4714d0c121313c900ecf30541d158eb2b9b178cdb8eca6457e', role:'reviewer', initials:'RH', color:'#d29922', reviewer_key:'Harris' },
   'Brandon Felldin': { pin:'483029d526219f816e8e8f6a9de07b422633dba180ffc26faac22862a017519f', role:'reviewer', initials:'BF', color:'#58a6ff', reviewer_key:'Felldin' },
 };
 
@@ -3092,7 +3090,7 @@ async function _doProcessImport(btn, origBtnText) {
 
   // ── Assign reviewers ───────────────────────────────────────────────────────
   const ALS_REVIEWERS  = ['Kristiniak','Armentrout','Steere'];
-  const BLS_REVIEWERS  = ['Harris','Felldin'];
+  const BLS_REVIEWERS  = ['Felldin'];
   const AUTO_ESC_TRIGGERS = new Set(['Ketamine Administration','Physical Restraint','Aeromedical Transport','Patient Death','Patient Injury During Care','MCI','Medical Command Contact \u2014 Order Denied or Not Completed','Staff Injury or Equipment Damage']);
   const ALS_TRIGGERS_IMPLIED = new Set(['Cardiac Arrest','STEMI Alert','Stroke Alert','Advanced Airway','Ketamine Administration','Electrical Therapy','Antibiotic Administration','Aeromedical Transport','Physical Restraint']);
 
